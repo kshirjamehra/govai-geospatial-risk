@@ -1,0 +1,40 @@
+Provider,City,Country,Lat,Lon,Risk_Score
+AWS (HQ Region),N. Virginia,USA,39.0438,-77.4874,2.44
+Google (Research),Mountain View,USA,37.3861,-122.0839,2.44
+OpenAI (HQ),San Francisco,USA,37.7749,-122.4194,2.44
+Microsoft (Azure),San Antonio,USA,29.4241,-98.4936,2.44
+Switch (Citadel),Reno,USA,39.5296,-119.8138,2.44
+AWS,Oregon,USA,45.5152,-122.6784,2.44
+CoreWeave,Plano,USA,33.0198,-96.6989,2.44
+Microsoft (Gov),Washington DC,USA,38.9072,-77.0369,2.44
+Azure,Toronto,Canada,43.6532,-79.3832,1.49
+GCP,Montreal,Canada,45.5017,-73.5673,1.49
+Azure,Dublin,Ireland,53.3498,-6.2603,1.31
+DeepMind (Research),London,UK,51.5074,-0.1278,1.63
+AWS,Frankfurt,Germany,50.1109,8.6821,1.53
+Mistral (Research),Paris,France,48.8566,2.3522,1.96
+GCP,Eemshaven,Netherlands,53.4357,6.8278,1.49
+AWS,Stockholm,Sweden,59.3293,18.0686,1.48
+Azure,Zurich,Switzerland,47.3769,8.5417,1.35
+GCP,Hamina,Finland,60.5693,27.1979,1.42
+Yandex,Moscow,Russia,55.7558,37.6173,3.35
+TSMC (Chips),Hsinchu,Taiwan,24.8138,120.9675,1.73
+Samsung (Chips),Suwon,South Korea,37.2636,127.0286,1.73
+GCP,Singapore,Singapore,1.3521,103.8198,1.34
+AWS,Mumbai,India,19.0760,72.8777,2.31
+Azure,Pune,India,18.5204,73.8567,2.31
+GCP,Tokyo,Japan,35.6762,139.6503,1.44
+Azure,Hong Kong,China,22.3193,114.1694,2.10
+Baidu,Beijing,China,39.9042,116.4074,2.10
+Alibaba,Hangzhou,China,30.2741,120.1551,2.10
+Tencent,Shenzhen,China,22.5431,114.0579,2.10
+GCP,Jakarta,Indonesia,6.2088,106.8456,1.78
+AWS,Sydney,Australia,33.8688,151.2093,1.50
+Azure,Tel Aviv,Israel,32.0853,34.7818,3.30
+GCP,Doha,Qatar,25.2854,51.5310,1.59
+Azure,Dubai,UAE,25.2769,55.2962,1.81
+G42 (AI Lab),Abu Dhabi,UAE,24.4539,54.3773,1.81
+AWS,Cape Town,South Africa,33.9249,18.4241,2.20
+Azure,Johannesburg,South Africa,26.2041,28.0473,2.20
+AWS,Sao Paulo,Brazil,23.5558,-46.6396,2.46
+GCP,Santiago,Chile,33.4489,-70.6693,1.89
